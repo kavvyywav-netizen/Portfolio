@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavya Portfolio | Private Admin Dashboard</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body class="admin-body">
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <!-- Admin Authentication Gate -->
+  <div id="admin-login-screen" class="admin-auth-wrapper">
+    <div class="glass-card admin-login-card">
+      <div class="brand-logo" style="margin-bottom: 1rem;">
+        <span class="logo-dot"></span>Kavya<span class="accent">.admin</span>
+      </div>
+      <h1>Admin Control Center</h1>
+      <p class="section-desc" style="margin-bottom: 1.5rem;">Sign in with your verified administrator credentials.</p>
+
+      <form id="admin-login-form" novalidate>
+        <div class="form-group">
+          <label for="admin-email">Admin Email</label>
+          <input type="email" id="admin-email" required placeholder="admin@kavya.dev" />
+        </div>
+        <div class="form-group">
+          <label for="admin-password">Password</label>
+          <input type="password" id="admin-password" required placeholder="••••••••••••" />
+        </div>
+        <button type="submit" id="admin-login-btn" class="btn btn-primary full-width">Authenticate</button>
+        <div id="admin-login-feedback" class="form-feedback"></div>
+      </form>
+      <div style="margin-top: 1.25rem; text-align: center;">
+        <a href="/index.html" class="btn-ghost-sm">← Return to Public Portfolio</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Authenticated Admin Workspace -->
+  <div id="admin-workspace" hidden>
+    <header class="navbar">
+      <div class="container nav-container">
+        <span class="brand-logo"><span class="logo-dot"></span>Kavya<span class="accent">.admin</span></span>
+        <div class="nav-actions">
+          <a href="/index.html" target="_blank" class="btn-ghost-sm">View Live Site ↗</a>
+          <button id="admin-logout-btn" class="btn btn-secondary" style="padding: 0.45rem 1rem;">Sign Out</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" style="padding-top: 6rem; padding-bottom: 4rem;">
+      <!-- Admin Navigation Tabs -->
+      <div class="admin-tabs" role="tablist">
+        <button class="filter-btn active" data-tab="tab-projects">Projects &amp; Docs</button>
+        <button class="filter-btn" data-tab="tab-certs">Certifications</button>
+        <button class="filter-btn" data-tab="tab-skills">Skills &amp; Experience</button>
+        <button class="filter-btn" data-tab="tab-notes">Visitor Notes (Private)</button>
+        <button class="filter-btn" data-tab="tab-messages">Contact Messages</button>
+      </div>
+
+      <div id="admin-global-toast" class="form-feedback" style="margin-bottom: 1rem;"></div>
+
+      <!-- TAB 1: PROJECTS & DOCUMENTATION -->
+      <section id="tab-projects" class="admin-panel-section">
+        <div class="admin-split">
+          <form id="project-editor-form" class="glass-card admin-form-card">
+            <h3 id="project-form-heading">Add Completed Project</h3>
+            <input type="hidden" id="proj-id" />
+
+            <div class="form-group">
+              <label for="proj-title">Project Title *</label>
+              <input type="text" id="proj-title" required placeholder="e.g., Enterprise RAG Knowledge Assistant" />
+            </div>
+
+            <div class="form-group">
+              <label for="proj-category">Category *</label>
+              <select id="proj-category" required>
+                <option value="Generative AI">Generative AI</option>
+                <option value="Full-Stack Web">Full-Stack Web</option>
+                <option value="Data & SQL">Data &amp; SQL</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="proj-desc">Description *</label>
+              <textarea id="proj-desc" rows="3" required placeholder="Describe architecture, problem solved, and measurable results..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="proj-tech">Tech Stack (comma-separated) *</label>
+              <input type="text" id="proj-tech" required placeholder="Python, LangChain, FastAPI, PostgreSQL, JavaScript" />
+            </div>
+
+            <div class="form-group">
+              <label for="proj-screenshot">Screenshot Image URL *</label>
+              <input type="url" id="proj-screenshot" required placeholder="https://..." />
+            </div>
+
+            <div class="form-group">
+              <label for="proj-github">GitHub Repository URL *</label>
+              <input type="url" id="proj-github" required placeholder="https://github.com/..." />
+            </div>
+
+            <div class="form-group">
+              <label for="proj-live">Live Website URL *</label>
+              <input type="url" id="proj-live" required placeholder="https://..." />
+            </div>
+
+            <div class="form-group">
+              <label for="proj-doc-file">Upload Documentation PDF (Optional if URL provided)</label>
+              <input type="file" id="proj-doc-file" accept=".pdf,application/pdf" />
+              <input type="url" id="proj-doc-url" placeholder="Or paste existing PDF URL" style="margin-top: 0.5rem;" />
+            </div>
+
+            <div class="form-group checkbox-row">
+              <input type="checkbox" id="proj-completed" checked />
+              <label for="proj-completed">Mark as Completed (Only completed projects appear publicly)</label>
+            </div>
+
+            <div style="display: flex; gap: 0.75rem;">
+              <button type="submit" class="btn btn-primary" style="flex:1;">Save Project</button>
+              <button type="button" id="reset-proj-form" class="btn btn-secondary">Clear</button>
+            </div>
+          </form>
+
+          <div class="glass-card admin-list-card">
+            <h3>Manage Projects</h3>
+            <div id="admin-projects-list" class="admin-items-stack"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: CERTIFICATIONS -->
+      <section id="tab-certs" class="admin-panel-section" hidden>
+        <div class="admin-split">
+          <form id="cert-editor-form" class="glass-card admin-form-card">
+            <h3>Add Certification</h3>
+            <div class="form-group">
+              <label for="cert-title">Certificate Title *</label>
+              <input type="text" id="cert-title" required placeholder="Generative AI with Large Language Models" />
+            </div>
+            <div class="form-group">
+              <label for="cert-issuer">Issuing Organization *</label>
+              <input type="text" id="cert-issuer" required placeholder="DeepLearning.AI / AWS / Google" />
+            </div>
+            <div class="form-group">
+              <label for="cert-date">Completion Date *</label>
+              <input type="text" id="cert-date" required placeholder="October 2025" />
+            </div>
+            <div class="form-group">
+              <label for="cert-file">Upload Certificate PDF/Image</label>
+              <input type="file" id="cert-file" accept=".pdf,.png,.jpg,.jpeg" />
+              <input type="url" id="cert-url" placeholder="Or paste certificate URL" style="margin-top: 0.5rem;" />
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Add Certification</button>
+          </form>
+
+          <div class="glass-card admin-list-card">
+            <h3>Existing Certifications</h3>
+            <div id="admin-certs-list" class="admin-items-stack"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: SKILLS & EXPERIENCE -->
+      <section id="tab-skills" class="admin-panel-section" hidden>
+        <div class="admin-split">
+          <form id="skill-editor-form" class="glass-card admin-form-card">
+            <h3>Add Skill or Tool</h3>
+            <div class="form-group">
+              <label for="skill-name">Skill / Tool Name *</label>
+              <input type="text" id="skill-name" required placeholder="Python / Docker / LangChain" />
+            </div>
+            <div class="form-group">
+              <label for="skill-type">Type *</label>
+              <select id="skill-type">
+                <option value="core">Core Language / Database</option>
+                <option value="tool">Framework / Tool / Cloud</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="skill-level">Proficiency / Tag *</label>
+              <input type="text" id="skill-level" required placeholder="Advanced / GenAI Pipelines" />
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Add Skill</button>
+
+            <hr style="margin: 1.5rem 0; border-color: var(--border-glass);" />
+
+            <h3>Add Experience / Achievement</h3>
+            <div class="form-group">
+              <label for="exp-type">Entry Type *</label>
+              <select id="exp-type">
+                <option value="timeline">Internship / Education Timeline</option>
+                <option value="achievement">Award / Accomplishment</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="exp-title">Role / Degree / Award Title *</label>
+              <input type="text" id="exp-title" placeholder="Generative AI Intern" />
+            </div>
+            <div class="form-group">
+              <label for="exp-org">Organization &amp; Period *</label>
+              <input type="text" id="exp-org" placeholder="TechLabs AI • May 2025 – Aug 2025" />
+            </div>
+            <div class="form-group">
+              <label for="exp-desc">Details *</label>
+              <textarea id="exp-desc" rows="2" placeholder="Key impact and technologies used..."></textarea>
+            </div>
+            <button type="button" id="add-exp-btn" class="btn btn-secondary full-width">Add Timeline / Award</button>
+          </form>
+
+          <div class="glass-card admin-list-card">
+            <h3>Current Skills &amp; Milestones</h3>
+            <div id="admin-skills-exp-list" class="admin-items-stack"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: VISITOR NOTES (PRIVATE STORAGE) -->
+      <section id="tab-notes" class="admin-panel-section" hidden>
+        <div class="glass-card admin-list-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <div>
+              <h3>Visitor Shared Notes (Private Bucket)</h3>
+              <p class="section-desc">Files are stored in a private Supabase Storage bucket and accessed via 60-second signed URLs.</p>
+            </div>
+            <button id="refresh-notes-btn" class="btn-ghost-sm">↻ Refresh</button>
+          </div>
+          <div id="admin-notes-list" class="admin-items-stack"></div>
+        </div>
+      </section>
+
+      <!-- TAB 5: CONTACT MESSAGES -->
+      <section id="tab-messages" class="admin-panel-section" hidden>
+        <div class="glass-card admin-list-card">
+          <h3>Recruiter &amp; Visitor Messages</h3>
+          <div id="admin-messages-list" class="admin-items-stack"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
