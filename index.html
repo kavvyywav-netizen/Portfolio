@@ -3,40 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kavya | Aspiring Generative AI Developer &amp; Web Developer</title>
-  <meta name="description" content="Portfolio of Kavya — Aspiring Generative AI Developer and Full-Stack Web Developer specializing in LLM applications, Python, Java, SQL, and modern web engineering." />
-  <meta name="keywords" content="Kavya, Generative AI Developer, Web Developer, Machine Learning, Python, Java, Portfolio, Software Engineering Internship" />
+  <title>Kavya | Aspiring Generative AI & Web Developer</title>
+  <meta name="description" content="Portfolio of Kavya — Aspiring Generative AI Developer and Web Developer specializing in Python, LLMs, SQL, and modern web applications." />
+  <meta name="keywords" content="Kavya, Generative AI Developer, Web Developer, Python, Machine Learning, Portfolio, Internship" />
   <meta name="author" content="Kavya" />
   <meta property="og:title" content="Kavya | Aspiring Generative AI Developer" />
-  <meta property="og:description" content="Explore completed Generative AI &amp; Web Engineering projects, certifications, and interactive AI assistant." />
+  <meta property="og:description" content="Explore completed Generative AI & Full-Stack Web projects, certifications, and interact with my Mini AI Assistant." />
   <meta property="og:type" content="website" />
 
-  <!-- Google Fonts: Plus Jakarta Sans, Space Grotesk & JetBrains Mono -->
+  <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="/css/variables.css" />
-  <link rel="stylesheet" href="/css/main.css" />
-  <link rel="stylesheet" href="/css/assistant.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/assistant.css" />
 </head>
 <body>
-  <!-- Initial Page Loader -->
+  <!-- Page Loader -->
   <div id="page-loader" class="page-loader" aria-hidden="true">
     <div class="loader-orb"></div>
-    <p class="loader-text">Initializing Kavya's Workspace...</p>
+    <p>Initializing Kavya's Workspace...</p>
   </div>
 
-  <!-- Ambient Background Orbs -->
-  <div class="bg-ambient" aria-hidden="true">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-  </div>
+  <!-- Background Ambient Glows -->
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
 
   <!-- Navigation Header -->
-  <header class="navbar" id="navbar">
+  <header class="navbar glass-nav" id="navbar">
     <div class="container nav-container">
       <a href="#home" class="brand-logo" aria-label="Kavya Home">
         <span class="logo-dot"></span>Kavya<span class="accent">.ai</span>
@@ -54,14 +50,14 @@
 
       <div class="nav-actions">
         <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark or Light Mode" title="Toggle Theme">
-          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="theme-icon-sun" class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg id="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
 
-        <a href="/admin.html" class="btn-ghost-sm" title="Admin Dashboard">Admin</a>
+        <a href="admin.html" class="btn btn-sm btn-outline" aria-label="Admin Portal">Admin</a>
 
         <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open Navigation Menu" aria-expanded="false">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
@@ -69,223 +65,206 @@
 
   <main>
     <!-- 1. HERO SECTION -->
-    <section id="home" class="hero-section">
+    <section id="home" class="hero-section section">
       <div class="container hero-grid">
         <div class="hero-content reveal">
           <div class="status-badge">
-            <span class="pulse-dot"></span> Open to Software &amp; GenAI Internships
+            <span class="pulse-dot"></span> Open to Generative AI & SWE Internships
           </div>
           <h1 class="hero-title">
             Hi, I'm <span class="gradient-text">Kavya</span>
           </h1>
-          <h2 class="hero-subtitle">Aspiring Generative AI Developer &amp; Web Developer</h2>
-          <p class="hero-description">
-            Building intelligent, human-centric web applications powered by Large Language Models, Retrieval-Augmented Generation (RAG), and clean full-stack architecture.
+          <h2 class="hero-subtitle">Aspiring Generative AI Developer & Web Developer</h2>
+          <p class="hero-description" id="hero-bio">
+            Building intelligent LLM-powered applications, RAG pipelines, and responsive full-stack web experiences with clean architecture and human-centric design.
           </p>
-          <div class="hero-cta">
+          <div class="hero-cta-group">
             <a href="#projects" class="btn btn-primary">
-              View Projects
+              <span>View Projects</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
             <a href="#contact" class="btn btn-secondary">Contact Me</a>
-            <button id="download-resume-btn" class="btn btn-glass">
+            <button id="download-resume-btn" class="btn btn-outline">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Resume PDF
+              <span>Download Resume (PDF)</span>
             </button>
           </div>
         </div>
 
         <div class="hero-visual reveal">
-          <div class="glass-card code-showcase">
-            <div class="window-header">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-              <span class="window-title">kavya_agent.py</span>
+          <div class="glass-card code-showcase-card">
+            <div class="card-header-dots">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="file-label">kavya_agent.py</span>
             </div>
-            <pre class="code-block"><code><span class="kw">class</span> <span class="cls">GenerativeEngineer</span>:
+            <pre class="code-snippet"><code><span class="kw">class</span> <span class="cls">KavyaProfile</span>:
     <span class="kw">def</span> <span class="fn">__init__</span>(self):
-        self.name = <span class="str">"Kavya"</span>
-        self.focus = [<span class="str">"LLMs"</span>, <span class="str">"RAG Pipelines"</span>, <span class="str">"Full-Stack Web"</span>]
-        self.stack = [<span class="str">"Python"</span>, <span class="str">"Java"</span>, <span class="str">"JavaScript"</span>, <span class="str">"SQL"</span>]
+        self.role = <span class="str">"Generative AI & Web Developer"</span>
+        self.stack = [<span class="str">"Python"</span>, <span class="str">"Java"</span>, <span class="str">"JS"</span>, <span class="str">"SQL"</span>]
+        self.focus = [
+            <span class="str">"LLM Orchestration & RAG"</span>,
+            <span class="str">"Prompt Engineering"</span>,
+            <span class="str">"Scalable Web Interfaces"</span>
+        ]
 
-    <span class="kw">def</span> <span class="fn">build_solution</span>(self, problem):
-        <span class="kw">return</span> f<span class="str">"Scalable AI + Intuitive UI for {problem}"</span></code></pre>
-            <div class="hero-metrics">
-              <div class="metric-pill">
-                <strong id="metric-projects">--</strong>
-                <span>Completed Projects</span>
-              </div>
-              <div class="metric-pill">
-                <strong id="metric-certs">--</strong>
-                <span>Verified Certs</span>
-              </div>
-            </div>
+    <span class="kw">def</span> <span class="fn">status</span>(self) -> <span class="cls">str</span>:
+        <span class="kw">return</span> <span class="str">"Ready to build impactful AI systems!"</span></code></pre>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. ABOUT ME -->
+    <!-- 2. ABOUT ME SECTION -->
     <section id="about" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">01 // Introduction</span>
-          <h2 class="section-title">About Me</h2>
+          <span class="section-tag">01. About Me</span>
+          <h2 class="section-title">Bridging Artificial Intelligence & Modern Web Engineering</h2>
         </div>
 
         <div class="about-grid">
-          <div class="glass-card about-card reveal">
-            <h3>My Journey into AI &amp; Technology</h3>
-            <p>
-              My fascination with technology began with building interactive web interfaces, where I learned how thoughtful engineering turns complex logic into effortless user experiences. As foundational models transformed software capabilities, I pivoted toward <strong>Generative AI</strong>—combining deterministic web engineering with probabilistic reasoning systems.
+          <div class="glass-card about-main reveal">
+            <h3>My Journey into AI & Technology</h3>
+            <p id="about-journey-1">
+              My fascination with technology began with building clean, interactive web interfaces—seeing how lines of HTML, CSS, and JavaScript could solve everyday problems for real people. As I deepened my foundation in Python, Java, and relational databases, I discovered the transformative potential of Generative AI.
             </p>
-            <p>
-              Today, I focus on bridging the gap between raw model intelligence and production-ready applications: designing structured prompt workflows, semantic search pipelines, and responsive frontends that make AI reliable, transparent, and genuinely helpful.
+            <p id="about-journey-2">
+              Today, I focus on combining reliable software engineering with Large Language Models, Retrieval-Augmented Generation (RAG), and intelligent agents. My goal is to engineer AI products that aren't just technically robust, but intuitive, transparent, and genuinely helpful.
             </p>
           </div>
 
-          <div class="about-highlights reveal">
-            <div class="glass-card highlight-item">
+          <div class="about-highlights">
+            <div class="glass-card highlight-card reveal">
               <div class="highlight-icon">🎓</div>
-              <div>
-                <h4>Education</h4>
-                <p id="about-education">B.Tech / B.E. in Computer Science &amp; Engineering — Focused on Artificial Intelligence, Data Structures, and Database Systems.</p>
-              </div>
+              <h4>Education Focus</h4>
+              <p id="about-education">B.Tech / B.E. in Computer Science & Engineering — Specialized in Artificial Intelligence, Data Structures, Algorithms, and DBMS.</p>
             </div>
-            <div class="glass-card highlight-item">
-              <div class="highlight-icon">🧠</div>
-              <div>
-                <h4>Career Interests</h4>
-                <p>Generative AI Engineering, LLM Evaluation &amp; Safety, Retrieval-Augmented Generation (RAG), and Scalable Full-Stack Web Development.</p>
-              </div>
-            </div>
-            <div class="glass-card highlight-item">
-              <div class="highlight-icon">⚡</div>
-              <div>
-                <h4>Engineering Philosophy</h4>
-                <p>Clean modular code, rigorous validation, accessible interfaces, and shipping complete, documented software.</p>
-              </div>
+            <div class="glass-card highlight-card reveal">
+              <div class="highlight-icon">🚀</div>
+              <h4>Career Interests</h4>
+              <p id="about-interests">Generative AI Engineering, Applied LLM Systems, Full-Stack AI Web Apps, and Software Engineering Internships.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. TECHNICAL SKILLS -->
+    <!-- 3. TECHNICAL SKILLS SECTION -->
     <section id="skills" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">02 // Capabilities</span>
-          <h2 class="section-title">Technical Skills</h2>
-          <p class="section-desc">Core programming languages and engineering tools powering my AI and web applications.</p>
+          <span class="section-tag">02. Technical Arsenal</span>
+          <h2 class="section-title">Core Languages & Technologies</h2>
         </div>
 
-        <h3 class="subsection-heading reveal">Core Languages &amp; Databases</h3>
-        <div id="core-skills-grid" class="skills-grid reveal"></div>
+        <h3 class="subsection-title reveal">Programming & Web Languages</h3>
+        <div id="core-skills-grid" class="skills-grid reveal" aria-live="polite">
+          <!-- Populated dynamically via app.js -->
+        </div>
 
-        <h3 class="subsection-heading reveal" style="margin-top: 2.5rem;">AI Frameworks, Cloud &amp; Developer Tools</h3>
-        <div id="tools-skills-grid" class="tools-grid reveal"></div>
+        <h3 class="subsection-title reveal" style="margin-top: 2.5rem;">AI Frameworks, Tools & Platforms</h3>
+        <div id="tools-skills-grid" class="tools-grid reveal" aria-live="polite">
+          <!-- Populated dynamically via app.js -->
+        </div>
       </div>
     </section>
 
-    <!-- 4. PROJECT SHOWCASE (COMPLETED ONLY) -->
+    <!-- 4. PROJECT SHOWCASE SECTION -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">03 // Portfolio</span>
-          <h2 class="section-title">Completed Projects</h2>
-          <p class="section-desc">Production-ready, thoroughly documented projects. Filter by domain below.</p>
+          <span class="section-tag">03. Completed Work</span>
+          <h2 class="section-title">Featured Engineering & AI Projects</h2>
+          <p class="section-subtitle">Every project below is 100% completed, documented, and deployed with source code.</p>
         </div>
 
-        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
-          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Completed</button>
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Project Categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
           <button class="filter-btn" data-filter="Generative AI" role="tab" aria-selected="false">Generative AI</button>
-          <button class="filter-btn" data-filter="Full-Stack Web" role="tab" aria-selected="false">Full-Stack Web</button>
-          <button class="filter-btn" data-filter="Data & SQL" role="tab" aria-selected="false">Data &amp; SQL</button>
+          <button class="filter-btn" data-filter="Web Development" role="tab" aria-selected="false">Web Development</button>
+          <button class="filter-btn" data-filter="Data & SQL" role="tab" aria-selected="false">Data & SQL</button>
         </div>
 
-        <div id="projects-grid" class="projects-grid reveal"></div>
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <!-- Populated dynamically with ONLY completed projects -->
+        </div>
       </div>
     </section>
 
-    <!-- 5. CERTIFICATIONS -->
+    <!-- 5. CERTIFICATIONS SECTION -->
     <section id="certifications" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">04 // Credentials</span>
-          <h2 class="section-title">Certifications</h2>
-          <p class="section-desc">Verified technical credentials in AI, cloud computing, and software engineering.</p>
+          <span class="section-tag">04. Credentials</span>
+          <h2 class="section-title">Verified Certifications</h2>
         </div>
 
-        <div id="certifications-grid" class="certs-grid reveal"></div>
+        <div id="certifications-grid" class="certs-grid" aria-live="polite">
+          <!-- Populated dynamically via app.js -->
+        </div>
       </div>
     </section>
 
-    <!-- 6. EXPERIENCE AND ACHIEVEMENTS -->
+    <!-- 6. EXPERIENCE & ACHIEVEMENTS SECTION -->
     <section id="experience" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">05 // Milestones</span>
-          <h2 class="section-title">Experience &amp; Achievements</h2>
+          <span class="section-tag">05. Milestones</span>
+          <h2 class="section-title">Experience, Education & Achievements</h2>
         </div>
 
-        <div class="exp-layout">
-          <div class="reveal">
-            <h3 class="subsection-heading">Experience &amp; Education Timeline</h3>
-            <div id="timeline-container" class="timeline"></div>
+        <div class="timeline-wrapper">
+          <div class="timeline-column reveal">
+            <h3 class="column-heading">Internships & Education</h3>
+            <div id="experience-timeline" class="timeline-list">
+              <!-- Populated dynamically -->
+            </div>
           </div>
 
-          <div class="reveal">
-            <h3 class="subsection-heading">Honors &amp; Accomplishments</h3>
-            <div id="achievements-container" class="achievements-list"></div>
+          <div class="timeline-column reveal">
+            <h3 class="column-heading">Awards & Accomplishments</h3>
+            <div id="achievements-list" class="achievements-grid">
+              <!-- Populated dynamically -->
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. CONTACT -->
+    <!-- 7. CONTACT SECTION -->
     <section id="contact" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">06 // Connect</span>
-          <h2 class="section-title">Get In Touch</h2>
-          <p class="section-desc">Interested in collaborating or discussing internship opportunities? Reach out directly.</p>
+          <span class="section-tag">06. Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Intelligent Together</h2>
         </div>
 
         <div class="contact-grid">
-          <div class="glass-card contact-info reveal">
-            <h3>Direct Channels</h3>
-            <p>I actively respond to recruiter inquiries, engineering collaborations, and mentorship opportunities.</p>
+          <div class="glass-card contact-info-card reveal">
+            <h3>Connect Directly</h3>
+            <p>Whether you're a recruiter, engineering manager, or fellow builder, I'd love to discuss Generative AI roles, internships, or collaborations.</p>
 
-            <div class="social-links">
-              <a href="https://github.com/kavya-ai-dev" target="_blank" rel="noopener noreferrer" class="social-card">
-                <span class="social-icon">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                </span>
-                <div>
-                  <strong>GitHub</strong>
-                  <span>github.com/kavya-ai-dev</span>
-                </div>
-              </a>
-
-              <a href="https://www.linkedin.com/in/kavya-ai-dev" target="_blank" rel="noopener noreferrer" class="social-card">
-                <span class="social-icon">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-                </span>
+            <div class="social-links-stack">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" id="contact-linkedin" class="social-item">
+                <span class="social-icon">in</span>
                 <div>
                   <strong>LinkedIn</strong>
-                  <span>linkedin.com/in/kavya-ai-dev</span>
+                  <span>Connect professionally</span>
                 </div>
               </a>
-
-              <a href="mailto:kavya.dev@example.com" class="social-card">
-                <span class="social-icon">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                </span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" id="contact-github" class="social-item">
+                <span class="social-icon">GH</span>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>Inspect my repositories</span>
+                </div>
+              </a>
+              <a href="mailto:kavya.dev@example.com" id="contact-email" class="social-item">
+                <span class="social-icon">@</span>
                 <div>
                   <strong>Email</strong>
-                  <span>kavya.dev@example.com</span>
+                  <span id="contact-email-text">kavya.dev@example.com</span>
                 </div>
               </a>
             </div>
@@ -293,31 +272,31 @@
 
           <form id="contact-form" class="glass-card contact-form reveal" novalidate>
             <div class="form-group">
-              <label for="contact-name">Your Name *</label>
-              <input type="text" id="contact-name" name="name" placeholder="e.g., Priya Sharma" required minlength="2" maxlength="100" />
-              <span class="field-error" id="err-contact-name"></span>
+              <label for="sender-name">Full Name *</label>
+              <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required minlength="2" />
+              <small class="error-msg" id="err-name"></small>
             </div>
 
             <div class="form-group">
-              <label for="contact-email">Email Address *</label>
-              <input type="email" id="contact-email" name="email" placeholder="priya@company.com" required />
-              <span class="field-error" id="err-contact-email"></span>
+              <label for="sender-email">Email Address *</label>
+              <input type="email" id="sender-email" name="email" placeholder="jane@company.com" required />
+              <small class="error-msg" id="err-email"></small>
             </div>
 
             <div class="form-group">
-              <label for="contact-subject">Subject *</label>
-              <input type="text" id="contact-subject" name="subject" placeholder="Internship Opportunity / Project Inquiry" required minlength="3" maxlength="150" />
-              <span class="field-error" id="err-contact-subject"></span>
+              <label for="sender-subject">Subject *</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Internship Opportunity / Collaboration" required minlength="3" />
+              <small class="error-msg" id="err-subject"></small>
             </div>
 
             <div class="form-group">
-              <label for="contact-message">Message *</label>
-              <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required minlength="10" maxlength="2000"></textarea>
-              <span class="field-error" id="err-contact-message"></span>
+              <label for="sender-message">Message *</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Write your message here..." required minlength="10"></textarea>
+              <small class="error-msg" id="err-message"></small>
             </div>
 
             <button type="submit" id="contact-submit-btn" class="btn btn-primary full-width">
-              Send Message
+              <span>Send Message</span>
             </button>
             <div id="contact-feedback" class="form-feedback" role="status" aria-live="polite"></div>
           </form>
@@ -326,222 +305,242 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="current-year"></span> Kavya. Engineered with clean HTML, CSS, JavaScript &amp; Generative AI principles.</p>
-      <button id="back-to-top" class="btn-ghost-sm" aria-label="Scroll back to top">↑ Back to Top</button>
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Kavya. Crafted with clean architecture & Generative AI precision.</p>
+      <button id="back-to-top" class="btn btn-sm btn-outline" aria-label="Back to Top">↑ Top</button>
     </div>
   </footer>
 
-  <!-- Document / Certificate Preview Modal -->
-  <div id="preview-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="glass-card modal-box">
+  <!-- DOCUMENT / CERTIFICATE PREVIEW MODAL -->
+  <div id="preview-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box glass-card">
       <div class="modal-header">
         <h3 id="modal-title">Document Preview</h3>
-        <button id="close-modal-btn" class="icon-btn" aria-label="Close Preview Modal">✕</button>
+        <div class="modal-actions">
+          <a id="modal-download-link" href="#" download class="btn btn-sm btn-primary">Download PDF</a>
+          <button id="modal-close-btn" class="icon-btn" aria-label="Close Preview">✕</button>
+        </div>
       </div>
-      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-body" id="modal-body">
+        <!-- Dynamic preview content -->
+      </div>
     </div>
   </div>
 
   <!-- =========================================================
-       SPECIAL FEATURE: MINI AI GIRL ASSISTANT ("MIRA")
-  ========================================================== -->
-  <div id="ai-assistant-root" class="ai-assistant-root">
-    <!-- Chat & Share Notes Drawer -->
-    <div id="ai-panel" class="glass-card ai-panel" role="region" aria-label="Kavya's AI Assistant" hidden>
-      <div class="ai-panel-header">
+       SPECIAL FEATURE: MINI AI GIRL ASSISTANT (FIXED BOTTOM-RIGHT)
+       ========================================================= -->
+  <div id="ai-assistant-root" class="ai-assistant-container" aria-live="polite">
+    <!-- Chat & Share Notes Panel -->
+    <div id="ai-chat-window" class="ai-chat-window glass-card hidden" role="dialog" aria-label="Kavya's AI Assistant">
+      <div class="ai-chat-header">
         <div class="ai-header-info">
           <span class="ai-online-dot"></span>
           <div>
-            <strong>Mira — Kavya's AI Guide</strong>
-            <span class="ai-substatus" id="ai-mood-label">Ready to help</span>
+            <strong>Aria • Kavya's Mini AI</strong>
+            <small id="ai-status-text">Online & ready to help</small>
           </div>
         </div>
-        <div class="ai-header-actions">
-          <button id="toggle-share-notes-tab" class="pill-action-btn" title="Share Notes with Kavya">
-            📎 Share Notes
-          </button>
-          <button id="close-ai-panel" class="icon-btn-sm" aria-label="Minimize AI Assistant">✕</button>
+        <div class="ai-header-tabs">
+          <button id="tab-chat-btn" class="ai-tab active" aria-pressed="true">Chat</button>
+          <button id="tab-notes-btn" class="ai-tab" aria-pressed="false">Share Notes</button>
+          <button id="ai-close-btn" class="icon-btn-sm" aria-label="Minimize Assistant">✕</button>
         </div>
       </div>
 
-      <!-- Tab 1: Interactive AI Chat -->
-      <div id="ai-chat-view" class="ai-view active">
-        <div id="ai-messages" class="ai-messages" aria-live="polite"></div>
-
-        <div class="ai-quick-chips" id="ai-quick-chips">
-          <button type="button" class="chip-btn" data-prompt="Who is Kavya?">👋 About Kavya</button>
-          <button type="button" class="chip-btn" data-prompt="Show completed projects">🚀 Projects</button>
-          <button type="button" class="chip-btn" data-prompt="What are Kavya's technical skills?">💻 Skills</button>
-          <button type="button" class="chip-btn" data-prompt="Show certificates and documentation">📜 Certificates</button>
-          <button type="button" class="chip-btn" data-action="open-notes">📝 Share Notes</button>
+      <!-- TAB 1: AI CHAT INTERFACE -->
+      <div id="ai-panel-chat" class="ai-panel">
+        <div id="ai-messages-list" class="ai-messages">
+          <!-- Messages injected by assistant.js -->
         </div>
 
-        <form id="ai-chat-form" class="ai-chat-form">
-          <input type="text" id="ai-chat-input" placeholder="Ask about projects, GitHub, skills..." autocomplete="off" required />
-          <button type="submit" class="ai-send-btn" aria-label="Send message">➤</button>
+        <div class="ai-quick-chips" id="ai-quick-chips">
+          <button type="button" class="chip-btn" data-prompt="Introduce Kavya">👋 Who is Kavya?</button>
+          <button type="button" class="chip-btn" data-prompt="Show completed projects">🚀 Projects</button>
+          <button type="button" class="chip-btn" data-prompt="What are Kavya's technical skills?">💻 Skills</button>
+          <button type="button" class="chip-btn" data-prompt="Show certifications and docs">📜 Certs & Docs</button>
+        </div>
+
+        <form id="ai-chat-form" class="ai-input-bar">
+          <input type="text" id="ai-chat-input" placeholder="Ask about Kavya's projects, skills, GitHub..." autocomplete="off" required />
+          <button type="submit" class="ai-send-btn" aria-label="Send Message">➤</button>
         </form>
       </div>
 
-      <!-- Tab 2: Secure Share Notes Feature -->
-      <div id="ai-notes-view" class="ai-view" hidden>
-        <div class="notes-header-banner">
-          <button type="button" id="back-to-chat-btn" class="link-back">← Back to Chat</button>
-          <h4>Share Notes with Kavya</h4>
-          <p>Upload study notes, feedback, or project briefs privately (PDF, DOCX, TXT up to 5MB).</p>
+      <!-- TAB 2: SHARE NOTES PANEL -->
+      <div id="ai-panel-notes" class="ai-panel hidden">
+        <div class="notes-intro">
+          <h4>Share Study Notes or Feedback with Kavya</h4>
+          <p>Upload a <strong>PDF, DOCX, or TXT</strong> file (max 5MB). Files are stored privately and visible only to Kavya.</p>
         </div>
 
         <form id="share-notes-form" class="notes-form" novalidate>
-          <div class="form-group">
-            <label for="note-sender-name">Your Name *</label>
-            <input type="text" id="note-sender-name" placeholder="Enter your name" required minlength="2" maxlength="80" />
+          <div class="form-group-sm">
+            <label for="note-visitor-name">Your Name *</label>
+            <input type="text" id="note-visitor-name" placeholder="Enter your name" required maxlength="80" />
           </div>
 
-          <div class="form-group">
-            <label for="note-message">Short Message *</label>
-            <textarea id="note-message" rows="2" placeholder="Add context about your notes..." required minlength="4" maxlength="500"></textarea>
+          <div class="form-group-sm">
+            <label for="note-visitor-msg">Short Message *</label>
+            <textarea id="note-visitor-msg" rows="2" placeholder="Add context about these notes..." required maxlength="500"></textarea>
           </div>
 
-          <div class="form-group">
-            <label for="note-file-input" class="file-dropzone" id="file-dropzone">
-              <input type="file" id="note-file-input" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" required hidden />
-              <span class="dropzone-icon">📄</span>
-              <span id="file-label-text">Click to select PDF, DOCX, or TXT (Max 5MB)</span>
+          <div class="form-group-sm">
+            <label for="note-file-input" class="file-drop-zone" id="file-drop-zone">
+              <input type="file" id="note-file-input" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" required />
+              <span id="file-drop-label">📎 Click to select PDF, DOCX, or TXT (Max 5MB)</span>
             </label>
           </div>
 
-          <!-- Real Upload Progress Bar -->
-          <div id="upload-progress-wrap" class="upload-progress-wrap" hidden>
-            <div class="progress-bar-track">
-              <div id="upload-progress-bar" class="progress-bar-fill" style="width: 0%"></div>
-            </div>
-            <span id="upload-progress-text">Uploading securely... 0%</span>
+          <!-- Upload Progress Bar -->
+          <div id="note-upload-progress-wrap" class="progress-wrap hidden">
+            <div class="progress-bar" id="note-upload-progress-bar"></div>
           </div>
 
-          <button type="submit" id="share-note-submit" class="btn btn-primary full-width">
-            Upload &amp; Share Privately
+          <button type="submit" id="note-submit-btn" class="btn btn-primary btn-sm full-width">
+            Securely Share Notes
           </button>
-          <div id="share-note-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+
+          <div id="note-status-feedback" class="form-feedback" role="status"></div>
         </form>
       </div>
     </div>
 
-    <!-- Speech Bubble -->
-    <div id="ai-speech-bubble" class="ai-speech-bubble">
-      <button id="dismiss-bubble" class="bubble-close" aria-label="Dismiss message">×</button>
-      <p id="ai-bubble-text">Hi there! 👋 I'm Mira. Click me to explore Kavya's AI projects or share notes!</p>
+    <!-- Cute Speech Bubble -->
+    <div id="ai-speech-bubble" class="ai-speech-bubble" role="button" tabindex="0" aria-label="Open Assistant Chat">
+      <span id="ai-bubble-text">Hi there! 👋 I'm Aria. Click me to explore Kavya's AI projects or share notes!</span>
+      <button id="ai-bubble-close" class="bubble-close" aria-label="Dismiss Speech Bubble">×</button>
     </div>
 
-    <!-- Animated Cartoon Mini Girl Character Button -->
-    <button id="ai-girl-trigger" class="ai-girl-trigger state-idle" aria-label="Open Kavya's AI Girl Assistant">
+    <!-- Animated Mini Girl Avatar Button -->
+    <button id="ai-avatar-trigger" class="ai-avatar-btn state-wave" aria-label="Interact with Mini AI Girl Assistant" title="Chat with Aria">
+      <!-- Custom SVG Cartoon Girl: Dusky/Warm Brown Skin, Long Dark Brown Hair, Lavender Outfit, Large Expressive Eyes -->
       <svg class="mini-girl-svg" viewBox="0 0 140 155" width="96" height="106" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <!-- Warm/Dusky Brown Skin Gradients -->
-          <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#9E6240" />
-            <stop offset="100%" stop-color="#824B2E" />
+          <linearGradient id="lavenderOutfit" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#c4b5fd" />
+            <stop offset="100%" stop-color="#8b5cf6" />
           </linearGradient>
-          <!-- Deep Dark Brown Hair -->
-          <linearGradient id="hairGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#26140E" />
-            <stop offset="100%" stop-color="#140906" />
+          <linearGradient id="hairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#2c1810" />
+            <stop offset="100%" stop-color="#1a0d08" />
           </linearGradient>
-          <!-- Lavender/Violet Modern Outfit -->
-          <linearGradient id="outfitGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#A78BFA" />
-            <stop offset="100%" stop-color="#7C3AED" />
-          </linearGradient>
-          <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
-            <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#090B1A" flood-opacity="0.45"/>
-          </filter>
+          <radialGradient id="cheekBlush" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f472b6" stop-opacity="0.55" />
+            <stop offset="100%" stop-color="#f472b6" stop-opacity="0" />
+          </radialGradient>
         </defs>
 
-        <g class="girl-body-group" filter="url(#softShadow)">
-          <!-- Long Back Hair -->
-          <path d="M32 62 C24 95, 25 132, 42 142 C55 147, 85 147, 98 142 C115 132, 116 95, 108 62 Z" fill="url(#hairGrad)" />
+        <!-- Back Long Dark Brown Hair -->
+        <path class="hair-back" d="M32 52 C20 85, 22 128, 34 146 C46 150, 94 150, 106 146 C118 128, 120 85, 108 52 Z" fill="url(#hairGrad)" />
 
-          <!-- Modern Lavender Sweater / Blazer Outfit -->
-          <path d="M40 112 C40 99, 54 94, 70 94 C86 94, 100 99, 100 112 L106 144 C106 148, 34 148, 34 144 Z" fill="url(#outfitGrad)" />
-          <!-- White Collar / Inner Top Detail -->
-          <path d="M58 95 L70 111 L82 95 Z" fill="#F5F3FF" />
-          <!-- Cute Gold/Lavender Tech Pin -->
-          <circle cx="85" cy="116" r="4" fill="#DDD6FE" />
-          <circle cx="85" cy="116" r="2" fill="#5B21B6" />
+        <!-- Breathing Upper Body Group -->
+        <g class="girl-body">
+          <!-- Neck (Warm Dusky Brown) -->
+          <rect x="61" y="88" width="18" height="16" rx="7" fill="#9c6244" />
+          <path d="M61 90 Q70 96 79 90 L79 95 Q70 100 61 95 Z" fill="#7c4a30" opacity="0.5" />
 
-          <!-- Left Hand (Static Resting) -->
-          <ellipse cx="38" cy="126" rx="7" ry="9" fill="url(#skinGrad)" />
+          <!-- Cute Modern Lavender Top & Collar -->
+          <path d="M40 112 C40 100, 54 98, 70 98 C86 98, 100 100, 100 112 L106 148 L34 148 Z" fill="url(#lavenderOutfit)" />
+          <!-- White/Lilac Peter Pan Collar Accent -->
+          <path d="M55 99 Q70 110 85 99 L80 108 Q70 114 60 108 Z" fill="#ede9fe" />
+          <!-- AI Sparkle Brooch -->
+          <circle cx="70" cy="118" r="4" fill="#fef08a" />
 
-          <!-- Right Arm & Waving Hand -->
+          <!-- Left Arm (Resting) -->
+          <path d="M41 108 C31 118, 30 132, 38 140" stroke="#9c6244" stroke-width="9" stroke-linecap="round" fill="none" />
+          <path d="M41 108 C36 113, 34 119, 34 124" stroke="#a78bfa" stroke-width="10" stroke-linecap="round" fill="none" />
+
+          <!-- Right Arm (Animated Waving / Thinking Arm) -->
           <g class="girl-wave-arm">
-            <path d="M98 106 Q116 96 121 78" stroke="url(#outfitGrad)" stroke-width="11" stroke-linecap="round" fill="none" />
-            <circle cx="122" cy="75" r="7.5" fill="url(#skinGrad)" />
+            <path d="M99 108 C113 102, 122 88, 120 74" stroke="#9c6244" stroke-width="9" stroke-linecap="round" fill="none" />
+            <path d="M99 108 C105 105, 110 101, 113 96" stroke="#a78bfa" stroke-width="10" stroke-linecap="round" fill="none" />
+            <!-- Cute Hand -->
+            <circle cx="120" cy="72" r="6.5" fill="#a86b4c" />
           </g>
+        </g>
 
-          <!-- Neck -->
-          <rect x="63" y="82" width="14" height="16" rx="6" fill="url(#skinGrad)" />
+        <!-- Head Group -->
+        <g class="girl-head">
+          <!-- Ears -->
+          <circle cx="37" cy="66" r="6.5" fill="#9c6244" />
+          <circle cx="103" cy="66" r="6.5" fill="#9c6244" />
+          <!-- Lavender Stud Earrings -->
+          <circle cx="37" cy="69" r="2.2" fill="#ddd6fe" />
+          <circle cx="103" cy="69" r="2.2" fill="#ddd6fe" />
 
-          <!-- Face (Dusky / Warm Brown Skin Tone) -->
-          <path d="M43 56 C43 36, 97 36, 97 56 C97 78, 85 89, 70 89 C55 89, 43 78, 43 56 Z" fill="url(#skinGrad)" />
+          <!-- Face Base (Dusky / Warm Brown Skin Tone) -->
+          <path d="M39 54 C39 32, 101 32, 101 54 C101 80, 87 94, 70 94 C53 94, 39 80, 39 54 Z" fill="#a86b4c" />
 
           <!-- Soft Blush -->
-          <ellipse cx="52" cy="69" rx="5.5" ry="3" fill="#D9777F" opacity="0.45" />
-          <ellipse cx="88" cy="69" rx="5.5" ry="3" fill="#D9777F" opacity="0.45" />
+          <ellipse cx="49" cy="73" rx="7.5" ry="4.5" fill="url(#cheekBlush)" />
+          <ellipse cx="91" cy="73" rx="7.5" ry="4.5" fill="url(#cheekBlush)" />
+
+          <!-- Eyebrows -->
+          <path class="brow-left" d="M47 52 Q54 48 61 52" stroke="#23120b" stroke-width="2.4" stroke-linecap="round" fill="none" />
+          <path class="brow-right" d="M79 52 Q86 48 93 52" stroke="#23120b" stroke-width="2.4" stroke-linecap="round" fill="none" />
 
           <!-- Expressive Large Eyes -->
           <g class="girl-eyes">
             <!-- Left Eye -->
-            <ellipse cx="57" cy="60" rx="6.2" ry="7" fill="#FFFFFF" />
-            <circle cx="57.5" cy="60.5" r="4.3" fill="#1E110B" />
-            <circle cx="59" cy="58.5" r="1.7" fill="#FFFFFF" />
+            <ellipse cx="54" cy="63" rx="7" ry="8" fill="#ffffff" />
+            <circle cx="54.5" cy="63.5" r="5.2" fill="#2b1710" />
+            <circle cx="54.5" cy="63.5" r="2.8" fill="#120906" />
+            <circle cx="52.5" cy="61" r="2" fill="#ffffff" />
+            <circle cx="56.5" cy="65.5" r="1" fill="#ffffff" />
+            <!-- Eyelash -->
+            <path d="M46.5 60 Q54 53 61.5 60" stroke="#1a0d08" stroke-width="2.4" stroke-linecap="round" fill="none" />
+
             <!-- Right Eye -->
-            <ellipse cx="83" cy="60" rx="6.2" ry="7" fill="#FFFFFF" />
-            <circle cx="82.5" cy="60.5" r="4.3" fill="#1E110B" />
-            <circle cx="84" cy="58.5" r="1.7" fill="#FFFFFF" />
+            <ellipse cx="86" cy="63" rx="7" ry="8" fill="#ffffff" />
+            <circle cx="85.5" cy="63.5" r="5.2" fill="#2b1710" />
+            <circle cx="85.5" cy="63.5" r="2.8" fill="#120906" />
+            <circle cx="83.5" cy="61" r="2" fill="#ffffff" />
+            <circle cx="87.5" cy="65.5" r="1" fill="#ffffff" />
+            <!-- Eyelash -->
+            <path d="M78.5 60 Q86 53 93.5 60" stroke="#1a0d08" stroke-width="2.4" stroke-linecap="round" fill="none" />
           </g>
 
-          <!-- Eyelids for Blinking -->
-          <g class="girl-eyelids">
-            <path d="M50 60 Q57 65 64 60" stroke="#26140E" stroke-width="2.5" fill="none" stroke-linecap="round" />
-            <path d="M76 60 Q83 65 90 60" stroke="#26140E" stroke-width="2.5" fill="none" stroke-linecap="round" />
+          <!-- Happy Closed Eyes (Shown on Happy state) -->
+          <g class="girl-eyes-happy">
+            <path d="M47 63 Q54 56 61 63" stroke="#1a0d08" stroke-width="2.8" stroke-linecap="round" fill="none" />
+            <path d="M79 63 Q86 56 93 63" stroke="#1a0d08" stroke-width="2.8" stroke-linecap="round" fill="none" />
           </g>
-
-          <!-- Eyebrows -->
-          <path d="M50 50 Q57 47 63 50" stroke="#1C0E09" stroke-width="2" fill="none" stroke-linecap="round" />
-          <path d="M77 50 Q83 47 90 50" stroke="#1C0E09" stroke-width="2" fill="none" stroke-linecap="round" />
 
           <!-- Cute Nose -->
-          <path d="M69 64 Q71 67 68 68" stroke="#6B3A21" stroke-width="1.6" fill="none" stroke-linecap="round" />
+          <path d="M69 68 Q71 71 68.5 72.5" stroke="#7c4a30" stroke-width="2" stroke-linecap="round" fill="none" />
 
-          <!-- Expressions: Default Smile vs Happy Open Smile vs Thinking -->
-          <path class="mouth-smile" d="M62 74 Q70 81 78 74" stroke="#4A1D1F" stroke-width="2.3" fill="none" stroke-linecap="round" />
-          <path class="mouth-happy" d="M61 73 Q70 85 79 73 Z" fill="#E11D48" stroke="#4A1D1F" stroke-width="1.5" />
-          <circle class="mouth-thinking" cx="72" cy="76" r="3" fill="#4A1D1F" />
+          <!-- Expressions: Default Smile / Happy Open / Thinking -->
+          <path class="mouth-smile" d="M62 79 Q70 86 78 79" stroke="#5c2828" stroke-width="2.5" stroke-linecap="round" fill="none" />
+          <path class="mouth-happy" d="M61 78 Q70 90 79 78 Z" fill="#e11d48" stroke="#5c2828" stroke-width="1.8" />
+          <circle class="mouth-thinking" cx="73" cy="81" r="3" fill="#5c2828" />
 
-          <!-- Front Hair Bangs & Long Side Locks -->
-          <path d="M39 58 C38 30, 56 22, 70 22 C84 22, 102 30, 101 58 C95 43, 83 37, 72 44 C62 37, 46 43, 39 58 Z" fill="url(#hairGrad)" />
-          <!-- Side Framing Strands -->
-          <path d="M39 52 C35 76, 37 108, 44 128 C46 105, 45 78, 45 58 Z" fill="url(#hairGrad)" />
-          <path d="M101 52 C105 76, 103 108, 96 128 C94 105, 95 78, 95 58 Z" fill="url(#hairGrad)" />
-
+          <!-- Front Hair Bangs & Side Locks -->
+          <path d="M36 56 C35 26, 105 26, 104 56 C100 41, 86 38, 74 46 C64 38, 44 40, 36 56 Z" fill="url(#hairGrad)" />
+          <!-- Flowing Side Locks -->
+          <path d="M37 48 C31 72, 32 105, 38 134 C42 115, 42 82, 41 56 Z" fill="url(#hairGrad)" />
+          <path d="M103 48 C109 72, 108 105, 102 134 C98 115, 98 82, 99 56 Z" fill="url(#hairGrad)" />
           <!-- Cute Lavender Hair Clip -->
-          <rect x="85" y="36" width="11" height="4.5" rx="2.2" transform="rotate(22 85 36)" fill="#C4B5FD" />
+          <rect x="86" y="38" width="11" height="4.5" rx="2.2" transform="rotate(18 86 38)" fill="#c4b5fd" />
         </g>
 
         <!-- Thinking Dots (Visible during thinking state) -->
         <g class="thinking-bubbles">
-          <circle cx="112" cy="40" r="3" fill="#C4B5FD" />
-          <circle cx="121" cy="31" r="4.2" fill="#A78BFA" />
-          <circle cx="131" cy="21" r="5.5" fill="#8B5CF6" />
+          <circle cx="114" cy="34" r="3" fill="#c4b5fd" />
+          <circle cx="122" cy="25" r="4.5" fill="#a78bfa" />
+          <circle cx="131" cy="14" r="6" fill="#8b5cf6" />
         </g>
       </svg>
     </button>
   </div>
 
-  <!-- Scripts -->
-  <script src="/js/api.js"></script>
-  <script src="/js/app.js"></script>
-  <script src="/js/assistant.js"></script>
+  <!-- Supabase Client SDK (CDN) + App Modules -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/data-service.js"></script>
+  <script src="js/assistant.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
